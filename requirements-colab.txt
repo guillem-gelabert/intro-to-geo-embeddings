@@ -79,7 +79,7 @@ pandas==3.0.5
     #   xarray
 pillow==12.3.0
     # via matplotlib
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via geo-embeddings-course
 pyogrio==0.13.0
     # via geopandas
